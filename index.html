@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CNC quality</title>
+<meta name="theme-color" content="#1f3f77">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CNC quality">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>CNC quality</h1>
+  <span class="sync connecting" id="sync" role="status">Connecting…</span>
+  <input id="find" type="search" aria-label="Find a machine, work order or name" placeholder="Find a machine, work order or name" autocomplete="off">
+</header>
+<main id="board"></main>
+<script src="vendor/firebase-app-compat.js"></script>
+<script src="vendor/firebase-auth-compat.js"></script>
+<script src="vendor/firebase-firestore-compat.js"></script>
+<script src="shared.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
